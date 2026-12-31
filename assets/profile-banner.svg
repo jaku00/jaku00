@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
+  <title id="title">jaku00 — Practical technology, built to last</title>
+  <desc id="desc">Dark navy banner with mint and violet circuit-inspired lines.</desc>
+  <rect x="1" y="1" width="998" height="218" rx="18" fill="#101b2c" stroke="#30455b" stroke-width="2"/>
+  <g stroke="#223b50" stroke-width="1" opacity=".8">
+    <path d="M680 18v184M720 18v184M760 18v184M800 18v184M840 18v184M880 18v184M920 18v184M960 18v184"/>
+    <path d="M660 50h320M660 90h320M660 130h320M660 170h320"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path stroke="#68e0c3" d="M671 170h73l40-40h64l54-80h65"/>
+    <path stroke="#9c90ff" d="M706 50h55l40 40h56l55 80h55"/>
+    <circle cx="671" cy="170" r="5" fill="#68e0c3" stroke="none"/>
+    <circle cx="706" cy="50" r="5" fill="#9c90ff" stroke="none"/>
+    <circle cx="967" cy="50" r="5" fill="#68e0c3" stroke="none"/>
+    <circle cx="967" cy="170" r="5" fill="#9c90ff" stroke="none"/>
+  </g>
+  <rect x="42" y="44" width="5" height="132" rx="2.5" fill="#68e0c3"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text x="66" y="74" font-size="18" fill="#68e0c3" font-weight="600" letter-spacing="3">OPEN SOURCE / PERSONAL PROJECTS</text>
+    <text x="66" y="130" font-size="58" fill="#f3f7fc" font-weight="700">jaku00</text>
+    <text x="68" y="165" font-size="23" fill="#c6d6e5">Practical technology, built to last.</text>
+  </g>
+</svg>
